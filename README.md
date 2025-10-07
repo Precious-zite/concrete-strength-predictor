@@ -1,6 +1,8 @@
 # Concrete Compressive Strength Prediction
 
 A Python project to predict the compressive strength of concrete based on mix components using machine learning models.
+Concrete is the most widely used construction material globally, and its compressive strength is one of the most critical properties for ensuring the structural integrity of buildings and infrastructure. Traditional methods of predicting compressive strength, such as using water-to-cement ratios, have limited accuracy when dealing with complex mixtures like high-performance concrete (HPC). In this study, various machine learning models—Linear Regression, Decision Tree, XGBoost, K-Nearest Neighbors (KNN), and Artificial Neural Networks (ANN)—are explored to predict the compressive strength of concrete based on its ingredients. The results show that ANN outperforms the other models in terms of prediction accuracy, followed closely by XGBoost. These findings suggest that machine learning methods can be powerful tools in optimizing concrete mixture designs for improved structural performance.
+
 
 ## Project Overview
 This project allows users to input concrete mix parameters (cement, water, aggregates, additives, etc.) and predict the compressive strength of the resulting concrete. It includes:
